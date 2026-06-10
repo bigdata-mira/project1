@@ -1,0 +1,7 @@
+20260610 실습시작
+
+git config --global user.name "한미라"
+git config --global user.email "hanmira89@korea.kr"
+
+윈도우에 생성할 폴더의 이름과 git허브에 생성하는 repository 폴더와 이름이 같아야함
+git clone git허브repository주소 
